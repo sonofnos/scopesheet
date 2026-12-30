@@ -1,0 +1,137 @@
+[
+ {
+  "name": "gym",
+  "sentences": [
+   {
+    "text": "Members create their own profile and password.",
+    "items": [
+     "accounts"
+    ]
+   },
+   {
+    "text": "They pay the monthly subscription with their debit card.",
+    "items": [
+     "payments"
+    ]
+   },
+   {
+    "text": "Trainers run classes that members can sign up to for a particular hour.",
+    "items": [
+     "booking"
+    ]
+   },
+   {
+    "text": "We want it in the Play Store.",
+    "items": [
+     "mobile"
+    ]
+   },
+   {
+    "text": "We like the colour green.",
+    "items": []
+   }
+  ]
+ },
+ {
+  "name": "school",
+  "sentences": [
+   {
+    "text": "Teachers enter scores for every pupil each term.",
+    "items": [
+     "records"
+    ]
+   },
+   {
+    "text": "Parents get an SMS when results are ready.",
+    "items": [
+     "notifications"
+    ]
+   },
+   {
+    "text": "The head teacher wants to know which classes are doing badly.",
+    "items": [
+     "reports"
+    ]
+   },
+   {
+    "text": "A bursar can see fees but a teacher cannot.",
+    "items": [
+     "roles"
+    ]
+   },
+   {
+    "text": "Fees are paid through the website.",
+    "items": [
+     "payments"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "logistics",
+  "sentences": [
+   {
+    "text": "Drivers snap the delivered parcel as proof.",
+    "items": [
+     "uploads"
+    ]
+   },
+   {
+    "text": "Dispatchers maintain the list of riders and their vehicles.",
+    "items": [
+     "records"
+    ]
+   },
+   {
+    "text": "Customers are told on WhatsApp when the rider is near.",
+    "items": [
+     "notifications"
+    ]
+   },
+   {
+    "text": "Corporate clients need a monthly bill.",
+    "items": [
+     "invoicing"
+    ]
+   },
+   {
+    "text": "We hope to expand to Ghana next year.",
+    "items": []
+   }
+  ]
+ },
+ {
+  "name": "farm",
+  "sentences": [
+   {
+    "text": "Field officers visit villages with no signal and still need to capture farmer details.",
+    "items": [
+     "offline",
+     "records"
+    ]
+   },
+   {
+    "text": "Harvest weights have to reach our bank's loan platform.",
+    "items": [
+     "integration"
+    ]
+   },
+   {
+    "text": "Each officer logs in with their own details.",
+    "items": [
+     "accounts"
+    ]
+   },
+   {
+    "text": "The director wants a picture of yields across all regions.",
+    "items": [
+     "reports"
+    ]
+   },
+   {
+    "text": "Drones should count the crops from the air.",
+    "items": []
+   }
+  ]
+ }
+]

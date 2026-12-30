@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>scopesheet</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; }
+  textarea { width: 100%; box-sizing: border-box; font: inherit; }
+  label { display: block; }
+  pre { white-space: pre-wrap; border-top: 1px solid #999; padding-top: 1rem; }
+</style>
+<h1>scopesheet</h1>
+<p>Describe what you want built. You get a draft plan, price, build instructions and QA checks.</p>
+<textarea id="idea" rows="7">Patients should book a time to see a doctor. We want to text them the day before. Only doctors may open the clinical notes. We are based in Ibadan.</textarea>
+<p><button id="go">Draft it</button> <span id="status" role="status"></span></p>
+<fieldset id="items" hidden><legend>In scope (tick or untick to reprice)</legend></fieldset>
+<pre id="sheet"></pre>
+<script src="/app.js"></script>
+</html>

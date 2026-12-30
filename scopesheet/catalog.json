@@ -1,0 +1,285 @@
+[
+ {
+  "id": "accounts",
+  "name": "Accounts and sign-in",
+  "description": "people sign up, log in or reset a password",
+  "days": 3,
+  "needs": [],
+  "keywords": [
+   "sign up",
+   "log in",
+   "login",
+   "sign in",
+   "password",
+   "account",
+   "register"
+  ],
+  "build": [
+   "Store passwords with a slow salted hash.",
+   "Expire sessions and reset links."
+  ],
+  "checks": [
+   "A wrong password and an unknown email give the same message.",
+   "A used or expired reset link is rejected."
+  ]
+ },
+ {
+  "id": "roles",
+  "name": "Roles and permissions",
+  "description": "different kinds of staff or users may see or do different things",
+  "days": 3,
+  "needs": [
+   "accounts"
+  ],
+  "keywords": [
+   "only managers",
+   "only admin",
+   "permission",
+   "role",
+   "allowed to",
+   "not be able to see"
+  ],
+  "build": [
+   "Check the role on the server for every request."
+  ],
+  "checks": [
+   "A user without the role gets a refusal when calling the endpoint directly."
+  ]
+ },
+ {
+  "id": "records",
+  "name": "Records and forms",
+  "description": "staff create, edit, search and list business records such as customers, stock, students or jobs",
+  "days": 4,
+  "needs": [],
+  "keywords": [
+   "record",
+   "list",
+   "add",
+   "edit",
+   "search",
+   "manage",
+   "register of",
+   "keep track",
+   "track"
+  ],
+  "build": [
+   "Validate on the server.",
+   "Keep who changed what and when."
+  ],
+  "checks": [
+   "Invalid input is rejected with the field named.",
+   "Search returns nothing for another organisation's records."
+  ]
+ },
+ {
+  "id": "booking",
+  "name": "Booking and scheduling",
+  "description": "customers or staff reserve a time slot, appointment or resource",
+  "days": 5,
+  "needs": [
+   "records"
+  ],
+  "keywords": [
+   "book",
+   "appointment",
+   "schedule",
+   "reserve",
+   "slot",
+   "calendar"
+  ],
+  "build": [
+   "Prevent double booking with a database constraint."
+  ],
+  "checks": [
+   "Two simultaneous bookings for one slot give exactly one success."
+  ]
+ },
+ {
+  "id": "payments",
+  "name": "Online payments",
+  "description": "customers pay money online by card or transfer",
+  "days": 6,
+  "needs": [
+   "accounts",
+   "records"
+  ],
+  "keywords": [
+   "pay",
+   "payment",
+   "card",
+   "checkout",
+   "transfer",
+   "fee",
+   "deposit"
+  ],
+  "build": [
+   "Verify the provider webhook signature.",
+   "Make charging idempotent on a unique reference."
+  ],
+  "checks": [
+   "A replayed webhook does not credit twice.",
+   "A failed payment never shows as paid."
+  ]
+ },
+ {
+  "id": "invoicing",
+  "name": "Invoices and receipts",
+  "description": "the system produces invoices, receipts or bills as documents",
+  "days": 3,
+  "needs": [
+   "records"
+  ],
+  "keywords": [
+   "invoice",
+   "receipt",
+   "bill",
+   "statement"
+  ],
+  "build": [
+   "Number invoices in an unbroken sequence.",
+   "Store money as integer minor units."
+  ],
+  "checks": [
+   "Totals equal the sum of the lines.",
+   "Two invoices never share a number."
+  ]
+ },
+ {
+  "id": "notifications",
+  "name": "Messages and reminders",
+  "description": "the system sends SMS, email, WhatsApp or push messages",
+  "days": 3,
+  "needs": [],
+  "keywords": [
+   "sms",
+   "email",
+   "whatsapp",
+   "notify",
+   "notification",
+   "remind",
+   "message"
+  ],
+  "build": [
+   "Send from a queue with retries."
+  ],
+  "checks": [
+   "A retry does not send the same message twice."
+  ]
+ },
+ {
+  "id": "reports",
+  "name": "Reports and dashboard",
+  "description": "owners or managers see totals, charts, summaries or exports",
+  "days": 4,
+  "needs": [
+   "records"
+  ],
+  "keywords": [
+   "report",
+   "dashboard",
+   "total",
+   "summary",
+   "chart",
+   "export",
+   "how much",
+   "how many"
+  ],
+  "build": [
+   "Compute figures in the database."
+  ],
+  "checks": [
+   "Figures match a hand count on seeded data."
+  ]
+ },
+ {
+  "id": "uploads",
+  "name": "File and photo uploads",
+  "description": "people attach or upload photos or documents",
+  "days": 2,
+  "needs": [],
+  "keywords": [
+   "upload",
+   "photo",
+   "picture",
+   "attach",
+   "document",
+   "scan"
+  ],
+  "build": [
+   "Check type and size on the server.",
+   "Serve files through signed links."
+  ],
+  "checks": [
+   "A file of a forbidden type is refused.",
+   "One user cannot open another user's file by guessing the link."
+  ]
+ },
+ {
+  "id": "offline",
+  "name": "Offline use",
+  "description": "the app must keep working without internet and sync later",
+  "days": 8,
+  "needs": [
+   "records"
+  ],
+  "keywords": [
+   "offline",
+   "no internet",
+   "without internet",
+   "poor network",
+   "bad network",
+   "sync"
+  ],
+  "build": [
+   "Give each offline action an id and apply it once."
+  ],
+  "checks": [
+   "Actions made offline appear once after reconnecting.",
+   "A sync interrupted halfway can be retried safely."
+  ]
+ },
+ {
+  "id": "mobile",
+  "name": "Mobile app",
+  "description": "a phone app installed on Android or iPhone",
+  "days": 10,
+  "needs": [],
+  "keywords": [
+   "mobile app",
+   "android",
+   "iphone",
+   "play store",
+   "app store",
+   "phone app"
+  ],
+  "build": [
+   "Keep business rules on the server."
+  ],
+  "checks": [
+   "The main journey works on a low-end Android phone."
+  ]
+ },
+ {
+  "id": "integration",
+  "name": "Connection to another system",
+  "description": "data must flow to or from an existing outside tool, such as accounting software, a bank or a government portal",
+  "days": 5,
+  "needs": [],
+  "keywords": [
+   "integrate",
+   "connect to",
+   "sync with",
+   "quickbooks",
+   "api",
+   "import from",
+   "existing system"
+  ],
+  "build": [
+   "Put the outside system behind one interface with timeouts and retries."
+  ],
+  "checks": [
+   "When the outside system is down the user's work is kept and retried."
+  ]
+ }
+]

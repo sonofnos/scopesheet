@@ -1,0 +1,103 @@
+[
+ {
+  "name": "clinic",
+  "sentences": [
+   {
+    "text": "Patients should pick a time to see a doctor from their phone browser.",
+    "items": [
+     "booking"
+    ]
+   },
+   {
+    "text": "We want to text them the day before so they don't forget.",
+    "items": [
+     "notifications"
+    ]
+   },
+   {
+    "text": "Nurses keep a file on each patient.",
+    "items": [
+     "records"
+    ]
+   },
+   {
+    "text": "Only doctors may open the clinical notes.",
+    "items": [
+     "roles"
+    ]
+   },
+   {
+    "text": "We are based in Ibadan.",
+    "items": []
+   }
+  ]
+ },
+ {
+  "name": "tailor",
+  "sentences": [
+   {
+    "text": "I run a tailoring shop and want to keep every customer's measurements.",
+    "items": [
+     "records"
+    ]
+   },
+   {
+    "text": "Customers should send a deposit online before I cut the fabric.",
+    "items": [
+     "payments"
+    ]
+   },
+   {
+    "text": "They can send pictures of the style they like.",
+    "items": [
+     "uploads"
+    ]
+   },
+   {
+    "text": "At month end I want to see what I earned.",
+    "items": [
+     "reports"
+    ]
+   },
+   {
+    "text": "My shop has been open for nine years.",
+    "items": []
+   }
+  ]
+ },
+ {
+  "name": "depot",
+  "sentences": [
+   {
+    "text": "Sales boys record each crate that leaves the depot.",
+    "items": [
+     "records"
+    ]
+   },
+   {
+    "text": "Network is terrible there so it has to work anyway.",
+    "items": [
+     "offline"
+    ]
+   },
+   {
+    "text": "Each buyer gets a receipt.",
+    "items": [
+     "invoicing"
+    ]
+   },
+   {
+    "text": "Figures should go into QuickBooks.",
+    "items": [
+     "integration"
+    ]
+   },
+   {
+    "text": "The manager alone can cancel a sale.",
+    "items": [
+     "roles"
+    ]
+   }
+  ]
+ }
+]
